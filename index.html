@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VolunteerData Safe</title>
+<style>
+  :root {
+    --bg: #faf9fc; --card: #ffffff; --line: #e6e1f0; --text: #1f2330; --muted: #5b6472;
+    --accent: #6c4bb4; --accent-dark: #563a96; --accent-soft: #f1eef7;
+    --high: #fbe3e6; --medium: #fdf0d5; --low: #e4f3ea; --ok: #1f7a4d;
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.45;
+         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 40px 24px 60px; }
+  h1 { margin: 0; font-size: 2rem; letter-spacing: -0.02em; }
+  h3 { font-size: 0.95rem; margin: 22px 0 8px; }
+  .subtitle { color: var(--muted); margin: 6px 0 28px; font-size: 1.05rem; max-width: 680px; }
+
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+          padding: 20px 22px; margin-bottom: 16px; transition: opacity .2s; }
+  .step.locked { opacity: 0.45; pointer-events: none; }
+  .step-title { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 1.05rem; }
+  .num { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%;
+         background: var(--accent); color: #fff; font-size: 0.85rem; font-weight: 700; flex: none; }
+
+  .load { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .option { border: 2px solid var(--line); border-radius: 12px; padding: 18px; text-align: center;
+            background: #fff; cursor: pointer; font: inherit; color: var(--text);
+            transition: border-color .15s, background .15s; }
+  .option:hover, .option.over { border-color: var(--accent); background: var(--accent-soft); }
+  .option b { display: block; font-size: 1rem; margin-bottom: 3px; }
+  .option span { color: var(--muted); font-size: 0.88rem; }
+  .option.primary { border-color: var(--accent); background: var(--accent-soft); }
+  .drop { border-style: dashed; display: block; }
+  .drop input { display: none; }
+  .status { margin: 12px 0 0; font-size: 0.92rem; color: var(--muted); }
+  .status b { color: var(--text); }
+  button.link { background: none; border: none; color: var(--accent); padding: 0; cursor: pointer;
+                font: inherit; text-decoration: underline; }
+
+  .purposes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .purpose { text-align: left; border: 2px solid var(--line); border-radius: 12px; padding: 14px 16px;
+             background: #fff; cursor: pointer; font: inherit; color: var(--text); }
+  .purpose:hover { border-color: var(--accent); }
+  .purpose.on { border-color: var(--accent); background: var(--accent-soft); }
+  .purpose b { display: block; margin-bottom: 4px; }
+  .purpose span { color: var(--muted); font-size: 0.86rem; }
+  .shared { margin-top: 14px; font-size: 0.9rem; color: var(--muted); }
+  .shared summary { cursor: pointer; list-style: none; }
+  .shared summary::-webkit-details-marker { display: none; }
+  .shared .change { color: var(--accent); text-decoration: underline; margin-left: 4px; }
+  .shared[open] .change { display: none; }
+  .columns { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+  .chip { padding: 4px 11px; border: 1px solid var(--line); border-radius: 999px; font: inherit;
+          font-size: 0.85rem; cursor: pointer; background: #fff; color: var(--muted); }
+  .chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .chip.pii:not(.on) { color: #b4233a; border-color: #f3c4cc; background: #fdf3f5; }
+  .chip.pii.on { background: #b4233a; border-color: #b4233a; }
+  .legend { color: #b4233a; }
+  .check { font-size: 0.9rem; display: flex; gap: 8px; align-items: center; color: var(--text); }
+
+  .summary { display: grid; grid-template-columns: 1fr auto 1fr auto; gap: 18px; align-items: center;
+             background: var(--accent-soft); border-radius: 12px; padding: 16px 20px; margin-bottom: 18px; }
+  .side .label { font-size: 0.82rem; color: var(--muted); }
+  .side .value { font-size: 1.5rem; font-weight: 700; }
+  .side .extra { font-size: 0.85rem; color: var(--muted); }
+  .arrow { font-size: 1.6rem; color: var(--accent); }
+  .btn { background: var(--accent); color: #fff; border: none; border-radius: 10px; padding: 12px 20px;
+         font: inherit; font-weight: 600; cursor: pointer; white-space: nowrap; }
+  .btn:hover { background: var(--accent-dark); }
+
+  .tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 16px; flex-wrap: wrap; }
+  .tabs button { background: none; border: none; padding: 10px 14px; font: inherit; color: var(--muted);
+                 cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+  .tabs button.active { color: var(--accent); border-bottom-color: var(--accent); font-weight: 600; }
+  .note { background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 6px;
+          padding: 10px 14px; margin: 0 0 14px; font-size: 0.92rem; }
+  .note.warn { background: #fff6e5; border-left-color: #e0a020; }
+  .hint { color: var(--muted); font-size: 0.88rem; margin: 6px 0 12px; }
+  .scroll { max-height: 420px; overflow: auto; border: 1px solid var(--line); border-radius: 10px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.87rem; background: #fff; }
+  th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--accent-soft); font-weight: 600; position: sticky; top: 0; }
+  .two { display: grid; grid-template-columns: 3fr 2fr; gap: 22px; }
+  .two > div { min-width: 0; }
+  .bar { display: grid; grid-template-columns: 105px 1fr 34px; align-items: center; gap: 8px;
+         margin: 7px 0; font-size: 0.87rem; }
+  .bar .track { background: var(--accent-soft); border-radius: 4px; height: 12px; }
+  .bar .fill { background: var(--accent); height: 100%; border-radius: 4px; }
+  .level-High { background: var(--high); }
+  .level-Medium { background: var(--medium); }
+  .level-Low { background: var(--low); }
+  mark { background: #fde2a7; border-radius: 3px; padding: 0 2px; }
+  details { margin-top: 14px; font-size: 0.9rem; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 0.8rem; text-align: center; }
+  @media (max-width: 760px) {
+    .load, .purposes, .two { grid-template-columns: 1fr; }
+    .summary { grid-template-columns: 1fr; }
+    .arrow { transform: rotate(90deg); justify-self: start; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>VolunteerData Safe</h1>
+  <p class="subtitle">Finds personal data in volunteer forms and makes a copy that shares only
+    what a task needs. Everything stays in your browser.</p>
+
+  <section class="step">
+    <h2 class="step-title"><span class="num">1</span> Load forms</h2>
+    <div class="load">
+      <button class="option primary" id="generate">
+        <b>Generate fictional forms</b>
+        <span>40 made-up volunteer forms, new each time</span>
+      </button>
+      <label class="option drop" id="drop">
+        <input type="file" id="file" accept=".csv,text/csv">
+        <b>Upload a CSV</b>
+        <span>Choose a file or drop it here</span>
+      </label>
+    </div>
+    <p class="status" id="status">No forms loaded yet.</p>
+  </section>
+
+  <section class="step locked" id="step2">
+    <h2 class="step-title"><span class="num">2</span> Who will receive the copy?</h2>
+    <div class="purposes" id="purposes"></div>
+    <details class="shared">
+      <summary><span id="shared-summary"></span> <span class="change">Change</span></summary>
+      <p class="hint">Click a column to add or remove it. <span class="legend">Red columns contain personal data.</span></p>
+      <div class="columns" id="columns"></div>
+      <label class="check"><input type="checkbox" id="age-band"> Add age group instead of birth date</label>
+    </details>
+  </section>
+
+  <section class="step locked" id="step3">
+    <h2 class="step-title"><span class="num">3</span> Check and download</h2>
+    <div id="results-empty" class="hint">Results appear here after you load forms.</div>
+    <div id="results" hidden>
+      <div class="summary" id="summary"></div>
+      <nav class="tabs">
+        <button data-tab="output" class="active">Safe copy</button>
+        <button data-tab="overview">What was found</button>
+        <button data-tab="risk">Risk by form</button>
+        <button data-tab="quality" id="quality-tab">Data quality</button>
+      </nav>
+      <div class="panel" id="output"></div>
+      <div class="panel" id="overview" hidden></div>
+      <div class="panel" id="risk" hidden></div>
+      <div class="panel" id="quality" hidden></div>
+    </div>
+  </section>
+
+  <footer>All generated forms are fictional. Any match with a real person is a coincidence.</footer>
+</main>
+
+<script>
+// ---------- rules (same as vds/ in Python) ----------
+
+const PROFILES = {
+  "Shift scheduling": {
+    about: "The coordinator plans shifts. Needs availability, languages and experience. " +
+           "Does not need phone numbers, IIN or addresses.",
+    short: "Availability, languages, experience",
+    keep: ["city", "languages", "availability", "experience_years"], ageBand: true,
+  },
+  "Uniform pickup": {
+    about: "Staff hand out T-shirts. Needs only the size and the city.",
+    short: "T-shirt size and city only",
+    keep: ["city", "t_shirt_size"], ageBand: false,
+  },
+  "Interview shortlist": {
+    about: "Reviewers read motivation answers without seeing names or contacts, " +
+           "so they judge the answer and not the person.",
+    short: "Motivation answers, no names or contacts",
+    keep: ["languages", "experience_years", "motivation"], ageBand: true,
+  },
+};
+
+const LABELS = {
+  name: "Name", phone: "Phone", email: "Email", iin: "IIN", birth_date: "Birth date",
+  address: "Address", health: "Health", social: "Social media", contact_text: "Contact text",
+  free_text: "Free text", other: "Other",
+};
+
+const WEIGHTS = { iin: 5, health: 4, phone: 3, address: 3, email: 2, birth_date: 2, social: 2, name: 2 };
+const HIDDEN_IN_TEXT = 2;
+const QUASI_IDENTIFIERS = ["age_band", "city", "gender"];
+const DIRECT_KINDS = new Set(["name", "phone", "email", "iin", "birth_date", "address", "health"]);
+const EMPTY_VALUES = new Set(["", "-", "нет", "жоқ", "no", "none", "n/a", "nan"]);
+
+const HEADER_HINTS = [
+  ["iin", ["iin", "иин"]],
+  ["email", ["email", "e-mail", "почта"]],
+  ["phone", ["phone", "телефон", "тел.", "mobile"]],
+  ["birth_date", ["birth", "рожд", "dob"]],
+  ["address", ["address", "адрес"]],
+  ["health", ["health", "medical", "здоров", "медицин"]],
+  ["contact_text", ["emergency", "экстрен"]],
+  ["name", ["name", "фио", "имя"]],
+];
+
+const COMMON_FIRST_NAMES = new Set(`
+  айгерим аружан аяулым асель алина алия ажар дана дильназ динара жанар жанель
+  камила мадина сауле томирис гульнара мария анна елена арман ерлан данияр алихан
+  темирлан ерасыл санжар айдос максат руслан нурлан марат асхат бауыржан дмитрий иван
+`.trim().split(/\s+/));
+
+const BIRTH_WORDS = ["родил", "рожд", "д.р", "born", "birth", "туған"];
+
+const EMAIL_RE = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g;
+const SOCIAL_RE = /(?<![\p{L}\p{N}_.@])@[A-Za-z0-9_][A-Za-z0-9_.]{1,28}[A-Za-z0-9_]/gu;
+const PHONE_RE = /(?<![\d+])(?:\+7|8)[\s-]?\(?7\d{2}\)?[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}(?!\d)/g;
+const IIN_RE = /(?<!\d)\d{12}(?!\d)/g;
+const DATE_RE = /(?<!\d)(?:\d{1,2}[./-]\d{1,2}[./-](?:19|20)\d{2}|(?:19|20)\d{2}-\d{2}-\d{2})(?!\d)/g;
+const ADDRESS_RE = /(?<![\p{L}\p{N}_])(?:[Уу]л\.|[Уу]лица|[Пп]р\.|[Пп]р-т|[Пп]роспект|[Мм]кр\.?|[Мм]икрорайон)\s*[А-ЯЁA-Z0-9][\p{L}\p{N}_-]*(?:\s[А-ЯЁA-Z][\p{L}\p{N}_-]*)?(?:,?\s*(?:д\.|дом)?\s*\d+[а-яa-z]?)?(?:,?\s*(?:кв\.|квартира)\s*\d+)?/gu;
+const NAME_TOKEN_RE = /(?<![\p{L}\p{N}_])[А-ЯЁӘҒҚҢӨҰҮҺІ][а-яёәғқңөұүһі]+(?![\p{L}\p{N}_])/gu;
+
+const full = re => new RegExp(`^(?:${re.source})$`, re.flags.replace("g", ""));
+const EMAIL_FULL = full(EMAIL_RE);
+const PHONE_FULL = full(PHONE_RE);
+
+function iinCheckDigit(first11) {
+  const d = [...first11].map(Number);
+  let check = d.reduce((s, x, i) => s + x * (i + 1), 0) % 11;
+  if (check === 10) {
+    const w = [3, 4, 5, 6, 7, 8, 9, 10, 11, 1, 2];
+    check = d.reduce((s, x, i) => s + x * w[i], 0) % 11;
+    if (check === 10) return null;
+  }
+  return check;
+}
+
+function iinIsValid(value) {
+  const v = String(value).trim();
+  if (!/^\d{12}$/.test(v)) return false;
+  if (iinCheckDigit(v.slice(0, 11)) !== Number(v[11])) return false;
+  const month = Number(v.slice(2, 4)), day = Number(v.slice(4, 6));
+  return month >= 1 && month <= 12 && day >= 1 && day <= 31 && "0123456".includes(v[6]);
+}
+
+function parseDate(value) {
+  const v = String(value).trim();
+  let m, y, mo, d;
+  if ((m = v.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/))) {
+    [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])];
+  } else if ((m = v.match(/^(\d{1,2})[./-](\d{1,2})[./-](\d{4})$/))) {
+    [d, mo, y] = [Number(m[1]), Number(m[2]), Number(m[3])];
+  } else {
+    return null;
+  }
+  const check = new Date(y, mo - 1, d);
+  if (check.getFullYear() !== y || check.getMonth() !== mo - 1 || check.getDate() !== d) return null;
+  return { y, m: mo, d };
+}
+
+function ageOn(born, today) {
+  const tm = today.getMonth() + 1, td = today.getDate();
+  const beforeBirthday = tm < born.m || (tm === born.m && td < born.d);
+  return today.getFullYear() - born.y - (beforeBirthday ? 1 : 0);
+}
+
+const pad = n => String(n).padStart(2, "0");
+const yymmdd = born => String(born.y).slice(2) + pad(born.m) + pad(born.d);
+const isEmpty = v => EMPTY_VALUES.has(String(v).trim().toLowerCase());
+
+function nearBirthWord(text, start) {
+  // The birth word must be in the same sentence as the date.
+  const window = text.slice(Math.max(0, start - 30), start);
+  const sentence = window.split(/[.!?]\s+[А-ЯЁA-Z]/).pop().toLowerCase();
+  return BIRTH_WORDS.some(w => sentence.includes(w));
+}
+
+function findNames(text, names) {
+  const tokens = [...text.matchAll(NAME_TOKEN_RE)];
+  const known = tokens.map(m => names.has(m[0].toLowerCase()));
+  const nextTo = (i, j) => j >= 0 && j < tokens.length &&
+    text.slice(tokens[Math.min(i, j)].index + tokens[Math.min(i, j)][0].length, tokens[Math.max(i, j)].index) === " ";
+  // A capitalised word right next to a known name is taken as part of the name.
+  const keep = tokens.map((_, i) => known[i] || (nextTo(i, i - 1) && known[i - 1]) || (nextTo(i, i + 1) && known[i + 1]));
+  const spans = [];
+  for (const [i, m] of tokens.entries()) {
+    if (!keep[i]) continue;
+    const last = spans[spans.length - 1];
+    // "Дана Касымова" should be one finding, not two
+    if (last && text.slice(last.end, m.index) === " ") last.end = m.index + m[0].length;
+    else spans.push({ start: m.index, end: m.index + m[0].length });
+  }
+  return spans.map(s => ({ kind: "name", start: s.start, end: s.end, text: text.slice(s.start, s.end) }));
+}
+
+function removeOverlaps(findings) {
+  const kept = [];
+  findings.sort((a, b) => a.start - b.start || (b.end - b.start) - (a.end - a.start));
+  for (const f of findings) {
+    if (kept.length && f.start < kept[kept.length - 1].end) continue;
+    kept.push(f);
+  }
+  return kept;
+}
+
+function findInText(text, names) {
+  const found = [];
+  const add = (kind, m) => found.push({ kind, start: m.index, end: m.index + m[0].length, text: m[0] });
+  for (const m of text.matchAll(EMAIL_RE)) add("email", m);
+  for (const m of text.matchAll(SOCIAL_RE)) add("social", m);
+  for (const m of text.matchAll(PHONE_RE)) add("phone", m);
+  for (const m of text.matchAll(IIN_RE)) if (iinIsValid(m[0])) add("iin", m);
+  for (const m of text.matchAll(DATE_RE)) if (nearBirthWord(text, m.index)) add("birth_date", m);
+  for (const m of text.matchAll(ADDRESS_RE)) add("address", m);
+  found.push(...findNames(text, names));
+  return removeOverlaps(found);
+}
+
+const WHOLE_VALUE_CHECKS = [
+  ["email", v => EMAIL_FULL.test(v)],
+  ["phone", v => PHONE_FULL.test(v)],
+  ["iin", v => iinIsValid(v)],
+];
+
+function classifyColumn(header, values, useHeaders) {
+  if (useHeaders) {
+    const h = header.trim().toLowerCase();
+    for (const [kind, hints] of HEADER_HINTS) if (hints.some(x => h.includes(x))) return kind;
+  }
+  const filled = values.map(v => String(v).trim()).filter(v => !isEmpty(v));
+  if (!filled.length) return "other";
+  if (filled.reduce((s, v) => s + v.length, 0) / filled.length > 40) return "free_text";
+  for (const [kind, check] of WHOLE_VALUE_CHECKS) {
+    if (filled.filter(check).length / filled.length >= 0.6) return kind;
+  }
+  return "other";
+}
+
+function knownNames(t, types) {
+  const names = new Set();
+  t.columns.forEach((c, j) => {
+    if (types[c] !== "name") return;
+    for (const r of t.rows) {
+      for (let token of r[j].split(/\s+/)) {
+        token = token.replace(/[.,]/g, "").toLowerCase();
+        if (token.length >= 3 && /^\p{L}+$/u.test(token)) names.add(token);
+      }
+    }
+  });
+  return names;
+}
+
+function scanTable(t, useHeaders = true, extraNames = new Set()) {
+  const types = {};
+  t.columns.forEach((c, j) => { types[c] = classifyColumn(c, t.rows.map(r => r[j]), useHeaders); });
+  const names = new Set([...knownNames(t, types), ...extraNames, ...COMMON_FIRST_NAMES]);
+  const findings = [];
+  t.columns.forEach((col, j) => {
+    const type = types[col];
+    t.rows.forEach((r, i) => {
+      const v = r[j];
+      if (isEmpty(v)) return;
+      if (DIRECT_KINDS.has(type)) {
+        findings.push({ row: i, column: col, kind: type, start: 0, end: v.length, text: v, location: "column" });
+      } else {
+        for (const f of findInText(v, names)) findings.push({ row: i, column: col, ...f, location: "text" });
+      }
+    });
+  });
+  return { types, findings };
+}
+
+function countBy(items, fn) {
+  const counts = {};
+  for (const x of items) { const k = fn(x); counts[k] = (counts[k] || 0) + 1; }
+  return counts;
+}
+
+function validateTable(t, types) {
+  const today = new Date(), issues = [];
+  const flag = (row, column, value, problem) => issues.push({ row, column, value, problem });
+  t.columns.forEach((col, j) => {
+    const type = types[col];
+    t.rows.forEach((r, i) => {
+      const v = r[j].trim();
+      if (isEmpty(v)) return;
+      if (type === "phone" && !PHONE_FULL.test(v)) flag(i, col, v, "phone number format not recognised");
+      else if (type === "email" && !EMAIL_FULL.test(v)) flag(i, col, v, "email address looks invalid");
+      else if (type === "iin" && !iinIsValid(v)) flag(i, col, v, "IIN has wrong length or check digit");
+      else if (type === "birth_date") {
+        const born = parseDate(v);
+        if (!born) { flag(i, col, v, "date could not be read"); return; }
+        const age = ageOn(born, today);
+        if (age < 14 || age > 80) flag(i, col, v, `age ${age} looks wrong`);
+        else if (age < 18) flag(i, col, v, `age ${age}: parental consent needed`);
+      }
+    });
+  });
+
+  const iinCol = t.columns.find(c => types[c] === "iin");
+  const birthCol = t.columns.find(c => types[c] === "birth_date");
+  if (iinCol && birthCol) {
+    const a = t.columns.indexOf(iinCol), b = t.columns.indexOf(birthCol);
+    t.rows.forEach((r, i) => {
+      const iin = r[a].trim(), born = parseDate(r[b]);
+      if (iinIsValid(iin) && born && iin.slice(0, 6) !== yymmdd(born)) {
+        flag(i, iinCol, iin, "IIN does not match birth date");
+      }
+    });
+  }
+  if (iinCol) {
+    const a = t.columns.indexOf(iinCol);
+    const counts = countBy(t.rows.filter(r => !isEmpty(r[a])), r => r[a].trim());
+    t.rows.forEach((r, i) => {
+      if ((counts[r[a].trim()] || 0) > 1) flag(i, iinCol, r[a], "same IIN appears in more than one form");
+    });
+  }
+  return issues;
+}
+
+function rowRisk(findings, n, types) {
+  const kinds = Array.from({ length: n }, () => new Set());
+  const inFreeText = new Set();
+  for (const f of findings) {
+    kinds[f.row].add(f.kind);
+    if (types[f.column] === "free_text") inFreeText.add(f.row);
+  }
+  return kinds.map((ks, i) => {
+    let score = [...ks].reduce((s, k) => s + (WEIGHTS[k] || 1), 0);
+    if (inFreeText.has(i)) score += HIDDEN_IN_TEXT;
+    const level = score >= 10 ? "High" : score >= 4 ? "Medium" : "Low";
+    return { row: i, score, level, found: [...ks].sort().join(", ") };
+  });
+}
+
+function kAnonymity(t) {
+  const idx = QUASI_IDENTIFIERS.map(c => t.columns.indexOf(c)).filter(j => j >= 0);
+  if (!idx.length) return null;
+  const key = r => idx.map(j => r[j]).join("\u0001");
+  const counts = countBy(t.rows, key);
+  return { sizes: t.rows.map(r => counts[key(r)]), cols: idx.map(j => t.columns[j]) };
+}
+
+// ---------- masking ----------
+
+const idMap = new Map();
+const usedIds = new Set();
+
+function pseudonym(source) {
+  // random IDs, kept only in memory while the page is open, so they can't be reversed
+  if (!idMap.has(source)) {
+    let id;
+    do {
+      const bytes = crypto.getRandomValues(new Uint8Array(3));
+      id = "V-" + [...bytes].map(b => b.toString(16).padStart(2, "0")).join("").toUpperCase();
+    } while (usedIds.has(id));
+    usedIds.add(id);
+    idMap.set(source, id);
+  }
+  return idMap.get(source);
+}
+
+function ageBand(value, today) {
+  const born = parseDate(value);
+  if (!born) return "unknown";
+  const age = ageOn(born, today);
+  if (age < 0) return "unknown";
+  if (age <= 17) return "under 18";
+  if (age <= 20) return "18-20";
+  if (age <= 24) return "21-24";
+  if (age <= 34) return "25-34";
+  return "35+";
+}
+
+function maskPhone(v) {
+  const digits = v.replace(/\D/g, "");
+  if (digits.length < 10) return "[PHONE]";
+  const d = digits.slice(-10);
+  return `+7 ${d.slice(0, 3)} *** ** ${d.slice(-2)}`;
+}
+
+function maskEmail(v) {
+  const at = v.indexOf("@");
+  if (at < 1) return "[EMAIL]";
+  return `${v[0]}***${v.slice(at).trim()}`;
+}
+
+function maskSpans(text, cellFindings) {
+  for (const f of [...cellFindings].sort((a, b) => b.start - a.start)) {
+    text = text.slice(0, f.start) + `[${f.kind.toUpperCase()}]` + text.slice(f.end);
+  }
+  return text;
+}
+
+function transform(value, type, cellFindings) {
+  if (isEmpty(value)) return value;
+  switch (type) {
+    case "name": return value.split(/\s+/).filter(Boolean).map(p => p[0] + ".").join(" ");
+    case "phone": return maskPhone(value);
+    case "email": return maskEmail(value.trim());
+    case "iin": return "[IIN]";
+    case "birth_date": return "[BIRTH_DATE]";
+    case "address": return "[ADDRESS]";
+    case "health": return value;   // only kept when chosen on purpose, the page warns
+    default: return maskSpans(value, cellFindings);
+  }
+}
+
+function anonymize(t, types, findings, keepList, addAgeBand) {
+  const today = new Date();
+  const idCols = t.columns.map((c, j) => j).filter(j => ["name", "iin"].includes(types[t.columns[j]]));
+  const birthCol = t.columns.findIndex(c => types[c] === "birth_date");
+  const withAge = addAgeBand && birthCol >= 0;
+  const byCell = {};
+  for (const f of findings) (byCell[f.row + "|" + f.column] ||= []).push(f);
+
+  const kept = keepList.filter(c => t.columns.includes(c));
+  const columns = ["volunteer_id", ...(withAge ? ["age_band"] : []), ...kept];
+  const rows = t.rows.map((r, i) => {
+    const source = idCols.map(j => r[j].trim().toLowerCase()).join("|") || "row-" + i;
+    const out = [pseudonym(source)];
+    if (withAge) out.push(ageBand(r[birthCol], today));
+    for (const c of kept) out.push(transform(r[t.columns.indexOf(c)], types[c], byCell[i + "|" + c] || []));
+    return out;
+  });
+  return { columns, rows };
+}
+
+// ---------- CSV ----------
+
+function parseCSV(text) {
+  text = text.replace(/^\uFEFF/, "");
+  const firstLine = text.split(/\r?\n/, 1)[0] || "";
+  const sep = firstLine.split(";").length > firstLine.split(",").length ? ";" : ",";
+  const rows = [];
+  let row = [], field = "", quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (quoted) {
+      if (ch === '"') {
+        if (text[i + 1] === '"') { field += '"'; i++; } else quoted = false;
+      } else field += ch;
+    } else if (ch === '"') quoted = true;
+    else if (ch === sep) { row.push(field); field = ""; }
+    else if (ch === "\n") { row.push(field); rows.push(row); row = []; field = ""; }
+    else if (ch !== "\r") field += ch;
+  }
+  if (field !== "" || row.length) { row.push(field); rows.push(row); }
+  if (!rows.length) return { columns: [], rows: [] };
+  const columns = rows.shift().map(h => h.trim());
+  const data = rows.filter(r => r.some(c => c.trim() !== "")).map(r => columns.map((_, j) => r[j] ?? ""));
+  return { columns, rows: data };
+}
+
+function toCSV(t) {
+  const q = v => /[",;\n]/.test(v) ? `"${String(v).replace(/"/g, '""')}"` : v;
+  return [t.columns, ...t.rows].map(r => r.map(q).join(",")).join("\n");
+}
+
+function download(t, name) {
+  const blob = new Blob(["\uFEFF" + toCSV(t)], { type: "text/csv;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+
+// ---------- fictional forms (same idea as generate_data.py) ----------
+
+const GEN = {
+  firstF: ["Аяулым", "Айгерим", "Аружан", "Асель", "Алина", "Дана", "Дильназ", "Жанель", "Камила",
+           "Мадина", "Томирис", "Мария"],
+  firstM: ["Арман", "Ерлан", "Данияр", "Алихан", "Темирлан", "Ерасыл", "Санжар", "Айдос", "Максат",
+           "Руслан", "Дмитрий"],
+  surnames: ["Ахметов", "Сейткалиев", "Жумабаев", "Касымов", "Нурланов", "Омаров", "Бекенов",
+             "Тулегенов", "Искаков", "Садыков", "Ким", "Петров"],
+  mothers: ["Сауле", "Гульнара", "Жанар", "Динара", "Гаухар", "Елена"],
+  fathers: ["Нурлан", "Марат", "Асхат", "Бауыржан", "Серик"],
+  cities: ["Алматы", "Алматы", "Алматы", "Астана", "Шымкент", "Конаев"],
+  streets: ["ул. Абая", "ул. Толе би", "ул. Сатпаева", "ул. Жандосова", "пр. Аль-Фараби",
+            "ул. Розыбакиева", "мкр. Аксай-4", "мкр Самал-2", "ул. Байзакова"],
+  languages: ["казахский, русский", "русский, английский", "казахский, русский, английский",
+              "русский", "казахский, английский"],
+  availability: ["Пт вечер, Сб", "Сб, Вс", "только Вс", "Пт, Сб, Вс", "будни после 18:00"],
+  sizes: ["XS", "S", "M", "L", "XL"],
+  health: ["", "", "", "", "нет", "нет", "астма", "аллергия на орехи", "сахарный диабет 1 типа",
+           "не может долго стоять", "носит линзы"],
+  operators: ["701", "702", "705", "707", "747", "771", "775", "776", "777", "778"],
+  domains: ["gmail.com", "mail.ru", "mail.kz", "inbox.ru"],
+  phoneStyles: ["plus_spaces", "eight_brackets", "compact", "plus_compact", "dashes"],
+  openings: [
+    "Хочу получить опыт работы на больших мероприятиях.",
+    "Люблю музыку и хочу помогать людям.",
+    "В школе был опыт организации фестиваля, хочу продолжить.",
+    "Хочу улучшить английский и познакомиться с новыми людьми.",
+    "Интересно увидеть, как устроен концерт изнутри.",
+    "Волонтёрство помогает мне стать увереннее.",
+  ],
+  extras: ["phone", "email", "social", "birth", "address", "friend", "email_hidden", "phone_dots",
+           "event_date", "order_number"],
+};
+
+const TRANSLIT = {
+  а: "a", б: "b", в: "v", г: "g", д: "d", е: "e", ё: "e", ж: "zh", з: "z", и: "i", й: "i", к: "k",
+  л: "l", м: "m", н: "n", о: "o", п: "p", р: "r", с: "s", т: "t", у: "u", ф: "f", х: "h", ц: "ts",
+  ч: "ch", ш: "sh", щ: "sh", ъ: "", ы: "y", ь: "", э: "e", ю: "yu", я: "ya", ә: "a", ғ: "g", қ: "q",
+  ң: "n", ө: "o", ұ: "u", ү: "u", һ: "h", і: "i",
+};
+
+const rand = n => Math.floor(Math.random() * n);
+const pick = list => list[rand(list.length)];
+const randomDigits = n => Array.from({ length: n }, () => rand(10)).join("");
+const translit = s => [...s.toLowerCase()].map(c => TRANSLIT[c] ?? c).join("");
+const femaleForm = s => /(ов|ев|ин)$/.test(s) ? s + "а" : s;
+
+function sample(list, k) {
+  const copy = [...list];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = rand(i + 1);
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy.slice(0, k);
+}
+
+function fmtPhone(d, style) {
+  const [a, b, c, e] = [d.slice(0, 3), d.slice(3, 6), d.slice(6, 8), d.slice(8)];
+  return {
+    plus_spaces: `+7 ${a} ${b} ${c} ${e}`,
+    eight_brackets: `8 (${a}) ${b}-${c}-${e}`,
+    compact: `8${d}`,
+    plus_compact: `+7${d}`,
+    dashes: `8-${a}-${b}-${c}-${e}`,
+  }[style];
+}
+
+const newPhone = () => fmtPhone(pick(GEN.operators) + randomDigits(7), pick(GEN.phoneStyles));
+
+function fmtDate(born, style) {
+  const [y, m, d] = [born.y, pad(born.m), pad(born.d)];
+  return { iso: `${y}-${m}-${d}`, dots: `${d}.${m}.${y}`, slashes: `${d}/${m}/${y}` }[style];
+}
+
+function makeIin(born, female) {
+  const sex = born.y < 2000 ? (female ? 4 : 3) : (female ? 6 : 5);
+  for (;;) {
+    const body = yymmdd(born) + sex + randomDigits(4);
+    const check = iinCheckDigit(body);
+    if (check !== null) return body + check;
+  }
+}
+
+function makePerson() {
+  const female = Math.random() < 0.6;
+  const first = pick(female ? GEN.firstF : GEN.firstM);
+  const surname = pick(GEN.surnames);
+  const date = new Date(1996, 0, 1 + rand(5300));
+  const born = { y: date.getFullYear(), m: date.getMonth() + 1, d: date.getDate() };
+  const user = translit(first) + pick(["", ".", "_"]) + translit(surname).slice(0, 4) +
+               pick(["", String(born.y % 100), String(1 + rand(99))]);
+  return {
+    female, first, surname, born,
+    age: ageOn(born, new Date()),
+    surnameForm: female ? femaleForm(surname) : surname,
+    phoneDigits: pick(GEN.operators) + randomDigits(7),
+    email: `${user}@${pick(GEN.domains)}`,
+    handle: "@" + translit(first) + pick(["_vol", "_kz", ".art", String(born.y)]),
+    iin: makeIin(born, female),
+  };
+}
+
+function extraSentence(kind, p) {
+  const d = p.phoneDigits;
+  switch (kind) {
+    case "phone": return ` Лучше звонить на ${fmtPhone(d, pick(GEN.phoneStyles))}.`;
+    case "email": return ` Резюме могу отправить с ${p.email}.`;
+    case "social": return ` Мой инстаграм ${p.handle}.`;
+    case "birth": return ` Мне ${p.age}, ${p.female ? "родилась" : "родился"} ${fmtDate(p.born, "dots")}.`;
+    case "address": return ` Живу на ${pick(GEN.streets)} ${1 + rand(180)}, могу приходить пешком.`;
+    case "friend": {
+      const f = Math.random() < 0.5;
+      const name = `${pick(f ? GEN.firstF : GEN.firstM)} ${f ? femaleForm(pick(GEN.surnames)) : pick(GEN.surnames)}`;
+      return ` Со мной хочет пойти ${f ? "подруга" : "друг"} ${name}.`;
+    }
+    case "email_hidden": return ` Почта: ${p.email.replace("@", " собака ")}.`;
+    case "phone_dots": return ` Мой номер 8.${d.slice(0, 3)}.${d.slice(3, 6)}.${d.slice(6, 8)}.${d.slice(8)}.`;
+    case "event_date": return ` Дату концерта 20.06.2027 уже ${p.female ? "записала" : "записал"} в календарь.`;
+    case "order_number": {
+      let n;
+      do { n = randomDigits(12); } while (iinIsValid(n));
+      return ` Номер заявки на сайте ${n}.`;
+    }
+  }
+}
+
+function generateForms(n = 40) {
+  const columns = ["form_id", "full_name", "gender", "birth_date", "iin", "phone", "email", "city",
+                   "address", "languages", "availability", "t_shirt_size", "experience_years",
+                   "emergency_contact", "health_notes", "motivation"];
+  const rows = [];
+  for (let i = 0; i < n; i++) {
+    const p = makePerson();
+    const city = pick(GEN.cities);
+    const mother = Math.random() < 0.6;
+    const parent = mother
+      ? `${pick(GEN.mothers)} ${femaleForm(p.surname)} (мама)`
+      : `${pick(GEN.fathers)} ${p.surname} (папа)`;
+    const extras = sample(GEN.extras, pick([0, 1, 1, 2, 2, 3]));
+    rows.push([
+      `F-${1001 + i}`,
+      `${p.surnameForm} ${p.first}`,
+      p.female ? "Ж" : "М",
+      fmtDate(p.born, pick(["iso", "dots", "slashes"])),
+      p.iin,
+      fmtPhone(p.phoneDigits, pick(GEN.phoneStyles)),
+      p.email,
+      city,
+      `г. ${city}, ${pick(GEN.streets)}, д. ${1 + rand(180)}, кв. ${1 + rand(120)}`,
+      pick(GEN.languages),
+      pick(GEN.availability),
+      pick(GEN.sizes),
+      String(pick([0, 0, 1, 1, 2, 3, 4])),
+      `${parent}, ${newPhone()}`,
+      pick(GEN.health),
+      pick(GEN.openings) + extras.map(k => extraSentence(k, p)).join(""),
+    ]);
+  }
+
+  // Mistakes that real forms contain
+  const col = name => columns.indexOf(name);
+  if (n > 28) {
+    rows[4][col("email")] = rows[4][col("email")].replace("@", "");
+    const iin = rows[10][col("iin")];
+    rows[10][col("iin")] = iin.slice(0, -1) + ((Number(iin.slice(-1)) + 1) % 10);
+    rows[16][col("phone")] = rows[16][col("phone")].slice(0, -1);
+    rows[22][col("birth_date")] = "2015-03-10";
+    const d = rows[28][col("phone")].replace(/\D/g, "").slice(-10);
+    rows[28][col("phone")] = `8.${d.slice(0, 3)}.${d.slice(3, 6)}.${d.slice(6, 8)}.${d.slice(8)}`;
+  }
+  // Someone submitted the form twice
+  if (n > 6) {
+    const duplicate = [...rows[6]];
+    duplicate[col("form_id")] = `F-${1001 + n}`;
+    duplicate[col("availability")] = "Сб, Вс";
+    rows.push(duplicate);
+  }
+  return { columns, rows };
+}
+
+// ---------- page ----------
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const label = k => LABELS[k] || k;
+
+let table = null, scan = null, issues = [], generated = false;
+let purpose = Object.keys(PROFILES)[0];
+let keep = new Set();
+
+function htmlTable(headers, rows) {
+  const cell = c => (c && typeof c === "object")
+    ? `<td class="${c.cls}">${esc(c.text)}</td>` : `<td>${esc(c)}</td>`;
+  return `<div class="scroll"><table><thead><tr>${headers.map(h => `<th>${esc(h)}</th>`).join("")}</tr></thead>` +
+         `<tbody>${rows.map(r => `<tr>${r.map(cell).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+
+function bars(counts) {
+  const entries = Object.entries(counts).sort((a, b) => b[1] - a[1]);
+  const max = Math.max(1, ...entries.map(e => e[1]));
+  return entries.map(([k, n]) =>
+    `<div class="bar"><span>${esc(k)}</span><div class="track"><div class="fill" style="width:${100 * n / max}%"></div></div><span>${n}</span></div>`
+  ).join("");
+}
+
+function side(name, value, extra) {
+  return `<div class="side"><div class="label">${esc(name)}</div><div class="value">${esc(value)}</div>` +
+         `<div class="extra">${esc(extra)}</div></div>`;
+}
+
+function renderPurposes() {
+  $("purposes").innerHTML = Object.entries(PROFILES).map(([name, p]) =>
+    `<button class="purpose${name === purpose ? " on" : ""}" data-name="${esc(name)}" title="${esc(p.about)}">` +
+    `<b>${esc(name)}</b><span>${esc(p.short)}</span></button>`).join("");
+  $("purposes").querySelectorAll(".purpose").forEach(b => b.onclick = () => {
+    purpose = b.dataset.name;
+    resetKeep();
+    render();
+  });
+}
+
+function resetKeep() {
+  const p = PROFILES[purpose];
+  $("age-band").checked = p.ageBand;
+  keep = new Set(table ? p.keep.filter(c => table.columns.includes(c)) : []);
+}
+
+function renderColumns() {
+  const shared = table.columns.filter(c => keep.has(c));
+  $("shared-summary").textContent = `Shares ${shared.length} column${shared.length === 1 ? "" : "s"}: ` +
+    (shared.join(", ") || "none") + ($("age-band").checked ? " + age group" : "") + ".";
+  const found = countBy(scan.findings, f => f.column);
+  $("columns").innerHTML = table.columns.map(c => {
+    const cls = ["chip", keep.has(c) ? "on" : "", found[c] ? "pii" : ""].join(" ");
+    const title = found[c] ? ` title="${found[c]} personal data item(s) found"` : "";
+    return `<button class="${cls}" data-col="${esc(c)}"${title}>${esc(c)}</button>`;
+  }).join("");
+  $("columns").querySelectorAll(".chip").forEach(chip => chip.onclick = () => {
+    const c = chip.dataset.col;
+    keep.has(c) ? keep.delete(c) : keep.add(c);
+    render();
+  });
+}
+
+function render() {
+  renderPurposes();
+  if (!table) return;
+  renderColumns();
+
+  const { types, findings } = scan;
+  const keepList = table.columns.filter(c => keep.has(c));
+  const safe = anonymize(table, types, findings, keepList, $("age-band").checked);
+  const after = scanTable(safe, false, knownNames(table, types));
+  const riskBefore = rowRisk(findings, table.rows.length, types);
+  const inText = findings.filter(f => types[f.column] === "free_text" || types[f.column] === "contact_text");
+  const high = riskBefore.filter(x => x.level === "High").length;
+  const formId = i => table.rows[i][0];
+  const fileName = `volunteers_${purpose.toLowerCase().replace(/ /g, "_")}.csv`;
+
+  // summary
+  $("summary").innerHTML =
+    side("Original forms", `${findings.length} personal data items`,
+         `${table.rows.length} forms, ${table.columns.length} columns`) +
+    `<div class="arrow">→</div>` +
+    side(`Copy for ${purpose.toLowerCase()}`, `${after.findings.length} item${after.findings.length === 1 ? "" : "s"} detected`,
+         `${table.rows.length} rows, ${safe.columns.length} columns`) +
+    `<button class="btn" id="download">Download copy (CSV)</button>`;
+  $("download").onclick = () => download(safe, fileName);
+
+  // safe copy
+  const k = kAnonymity(safe);
+  let out = "";
+  if (after.findings.length) {
+    out += `<div class="note warn"><b>${after.findings.length} item(s) in the copy still look like personal data.</b> ` +
+      `They are listed below. Remove the column or check them before sending.</div>` +
+      htmlTable(["Row", "Column", "Type", "Text"], after.findings.map(f => [f.row + 1, f.column, label(f.kind), f.text]));
+  } else {
+    out += `<div class="note">The tool found no personal data in the copy. It can only count what it recognises, ` +
+      `for example a phone number written as <i>8.701.234.56.78</i> is missed, so read the preview before sending.</div>`;
+  }
+  if (keepList.some(c => types[c] === "health")) {
+    out += `<div class="note warn">Health information is a special category of data. Share it only with the medical team.</div>`;
+  }
+  if (k) {
+    const alone = k.sizes.filter(s => s < 3).length;
+    out += alone
+      ? `<div class="note warn">${alone} volunteer(s) are in a group of fewer than 3 people with the same ` +
+        `${esc(k.cols.join(" + "))}. Someone who knows them could still recognise them. ` +
+        `Removing one of these columns makes the groups bigger.</div>`
+      : `<div class="note">Every volunteer shares their ${esc(k.cols.join(" + "))} with at least 2 others ` +
+        `(smallest group: ${Math.min(...k.sizes)}).</div>`;
+  }
+  out += `<h3>Preview</h3>${htmlTable(safe.columns, safe.rows)}` +
+    `<p class="hint">volunteer_id is random and exists only while this page is open. Duplicate forms from the ` +
+    `same person get the same ID, but the ID can't be turned back into a name.</p>`;
+  $("output").innerHTML = out;
+
+  // what was found
+  const perColumn = countBy(findings, f => f.column);
+  let html = `<div class="two"><div><h3>By column</h3>` +
+    htmlTable(["Column", "Detected as", "Items", "In copy"],
+      table.columns.map(c => [c, label(types[c]), perColumn[c] || 0, keep.has(c) ? "kept" : "removed"])) +
+    `</div><div><h3>By type</h3>${bars(countBy(findings, f => label(f.kind)))}</div></div>`;
+  if (inText.length) {
+    html += `<h3>Written inside text answers (${inText.length})</h3>` +
+      `<p class="hint">Nobody expects a phone number inside a motivation letter, which is why it gets forwarded by accident.</p>` +
+      htmlTable(["Form", "Column", "Type", "Text"], inText.map(f => [formId(f.row), f.column, label(f.kind), f.text]));
+  }
+  $("overview").innerHTML = html;
+
+  // risk
+  const sorted = [...riskBefore].sort((a, b) => b.score - a.score);
+  $("risk").innerHTML =
+    `<p class="hint">Risk of each original form if it were shared as it is. ${high} of ${table.rows.length} are high risk.</p>` +
+    htmlTable(["Form", "Score", "Level", "Found"],
+      sorted.map(r => [formId(r.row), r.score, { text: r.level, cls: "level-" + r.level }, r.found])) +
+    `<details><summary>How the score works</summary>
+      <p>Each type of personal data in a form adds points once. Data found inside free text adds
+      ${HIDDEN_IN_TEXT} more. 10 or more is High, 4 to 9 is Medium, below 4 is Low.</p>
+      ${htmlTable(["Type", "Points"], Object.entries(WEIGHTS).map(([k, w]) => [label(k), w]))}
+    </details>`;
+
+  // quality
+  $("quality-tab").textContent = `Data quality (${issues.length})`;
+  $("quality").innerHTML = issues.length
+    ? `<p class="hint">Problems to fix before the forms are used.</p>` +
+      htmlTable(["Form", "Column", "Value", "Problem"], issues.map(x => [formId(x.row), x.column, x.value, x.problem]))
+    : `<div class="note">No problems found.</div>`;
+}
+
+function loadTable(t, description) {
+  if (!t.columns.length || !t.rows.length) {
+    $("status").textContent = "The file looks empty.";
+    return;
+  }
+  table = t;
+  scan = scanTable(table);
+  issues = validateTable(table, scan.types);
+  idMap.clear();
+  usedIds.clear();
+  $("status").innerHTML = `<b>${esc(description)}</b>: ${table.rows.length} forms, ${table.columns.length} columns.` +
+    (generated ? ` <button class="link" id="save-forms">Download these forms</button>` : "");
+  if (generated) $("save-forms").onclick = () => download(table, "fictional_volunteer_forms.csv");
+  $("step2").classList.remove("locked");
+  $("step3").classList.remove("locked");
+  $("results-empty").hidden = true;
+  $("results").hidden = false;
+  resetKeep();
+  render();
+}
+
+function loadBuffer(buffer, name) {
+  let text;
+  try { text = new TextDecoder("utf-8", { fatal: true }).decode(buffer); }
+  catch { text = new TextDecoder("windows-1251").decode(buffer); }
+  generated = false;
+  loadTable(parseCSV(text), name);
+}
+
+// setup
+renderPurposes();
+
+$("generate").onclick = () => {
+  generated = true;
+  loadTable(generateForms(40), "Fictional forms");
+};
+$("age-band").onchange = render;
+$("file").onchange = async e => {
+  const f = e.target.files[0];
+  if (f) loadBuffer(await f.arrayBuffer(), f.name);
+  e.target.value = "";
+};
+
+const drop = $("drop");
+drop.ondragover = e => { e.preventDefault(); drop.classList.add("over"); };
+drop.ondragleave = () => drop.classList.remove("over");
+drop.ondrop = async e => {
+  e.preventDefault();
+  drop.classList.remove("over");
+  const f = e.dataTransfer.files[0];
+  if (f) loadBuffer(await f.arrayBuffer(), f.name);
+};
+
+document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("active", x === b));
+  document.querySelectorAll(".panel").forEach(p => { p.hidden = p.id !== b.dataset.tab; });
+});
+</script>
+</body>
+</html>

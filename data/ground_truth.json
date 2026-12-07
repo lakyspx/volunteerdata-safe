@@ -1,0 +1,3530 @@
+[
+ {
+  "row": 0,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Бекенова Аружан",
+  "location": "column"
+ },
+ {
+  "row": 0,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "30/01/1997",
+  "location": "column"
+ },
+ {
+  "row": 0,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "970130431867",
+  "location": "column"
+ },
+ {
+  "row": 0,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 771 908 30 16",
+  "location": "column"
+ },
+ {
+  "row": 0,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 20,
+  "value": "aruzhanbeke@inbox.ru",
+  "location": "column"
+ },
+ {
+  "row": 0,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 42,
+  "value": "г. Алматы, пр. Аль-Фараби, д. 144, кв. 105",
+  "location": "column"
+ },
+ {
+  "row": 0,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 11,
+  "value": "носит линзы",
+  "location": "column"
+ },
+ {
+  "row": 0,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Нурлан Бекенов",
+  "location": "text"
+ },
+ {
+  "row": 0,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 23,
+  "end": 39,
+  "value": "+7 707 909 96 03",
+  "location": "text"
+ },
+ {
+  "row": 0,
+  "column": "motivation",
+  "kind": "address",
+  "start": 56,
+  "end": 71,
+  "value": "мкр. Аксай-4 37",
+  "location": "text"
+ },
+ {
+  "row": 1,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Искакова Айгерим",
+  "location": "column"
+ },
+ {
+  "row": 1,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "29.05.1997",
+  "location": "column"
+ },
+ {
+  "row": 1,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "970529432319",
+  "location": "column"
+ },
+ {
+  "row": 1,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 707 786 57 97",
+  "location": "column"
+ },
+ {
+  "row": 1,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 21,
+  "value": "aigerim_iska8@mail.kz",
+  "location": "column"
+ },
+ {
+  "row": 1,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 39,
+  "value": "г. Шымкент, ул. Толе би, д. 143, кв. 74",
+  "location": "column"
+ },
+ {
+  "row": 1,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 17,
+  "value": "аллергия на орехи",
+  "location": "column"
+ },
+ {
+  "row": 1,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Динара Искакова",
+  "location": "text"
+ },
+ {
+  "row": 1,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 24,
+  "end": 41,
+  "value": "8 (771) 749-11-86",
+  "location": "text"
+ },
+ {
+  "row": 1,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 67,
+  "end": 82,
+  "value": "8.707.786.57.97",
+  "location": "text"
+ },
+ {
+  "row": 2,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 18,
+  "value": "Сейткалиева Жанель",
+  "location": "column"
+ },
+ {
+  "row": 2,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "05.02.1998",
+  "location": "column"
+ },
+ {
+  "row": 2,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "980205452918",
+  "location": "column"
+ },
+ {
+  "row": 2,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 15,
+  "value": "8-702-049-74-65",
+  "location": "column"
+ },
+ {
+  "row": 2,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 23,
+  "value": "zhanel.seit61@gmail.com",
+  "location": "column"
+ },
+ {
+  "row": 2,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 41,
+  "value": "г. Астана, пр. Аль-Фараби, д. 107, кв. 46",
+  "location": "column"
+ },
+ {
+  "row": 2,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Жанар Сейткалиева",
+  "location": "text"
+ },
+ {
+  "row": 2,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 26,
+  "end": 38,
+  "value": "+77053667127",
+  "location": "text"
+ },
+ {
+  "row": 2,
+  "column": "motivation",
+  "kind": "social",
+  "start": 62,
+  "end": 73,
+  "value": "@zhanel1998",
+  "location": "text"
+ },
+ {
+  "row": 3,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Касымова Томирис",
+  "location": "column"
+ },
+ {
+  "row": 3,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "08.04.1996",
+  "location": "column"
+ },
+ {
+  "row": 3,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "960408489075",
+  "location": "column"
+ },
+ {
+  "row": 3,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 15,
+  "value": "8-747-402-68-59",
+  "location": "column"
+ },
+ {
+  "row": 3,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 20,
+  "value": "tomiris.kasy@mail.kz",
+  "location": "column"
+ },
+ {
+  "row": 3,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 33,
+  "value": "г. Конаев, ул. Абая, д. 27, кв. 1",
+  "location": "column"
+ },
+ {
+  "row": 3,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Бауыржан Касымов",
+  "location": "text"
+ },
+ {
+  "row": 3,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 25,
+  "end": 41,
+  "value": "+7 775 661 76 03",
+  "location": "text"
+ },
+ {
+  "row": 3,
+  "column": "motivation",
+  "kind": "social",
+  "start": 50,
+  "end": 61,
+  "value": "@tomiris_kz",
+  "location": "text"
+ },
+ {
+  "row": 3,
+  "column": "motivation",
+  "kind": "email",
+  "start": 87,
+  "end": 107,
+  "value": "tomiris.kasy@mail.kz",
+  "location": "text"
+ },
+ {
+  "row": 4,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 13,
+  "value": "Касымов Ерлан",
+  "location": "column"
+ },
+ {
+  "row": 4,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "09.10.2009",
+  "location": "column"
+ },
+ {
+  "row": 4,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "091009574123",
+  "location": "column"
+ },
+ {
+  "row": 4,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 17,
+  "value": "8 (747) 595-71-17",
+  "location": "column"
+ },
+ {
+  "row": 4,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 20,
+  "value": "erlan.kasy20inbox.ru",
+  "location": "column"
+ },
+ {
+  "row": 4,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 41,
+  "value": "г. Алматы, ул. Розыбакиева, д. 58, кв. 69",
+  "location": "column"
+ },
+ {
+  "row": 4,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 13,
+  "value": "Асхат Касымов",
+  "location": "text"
+ },
+ {
+  "row": 4,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 22,
+  "end": 37,
+  "value": "8-776-280-38-52",
+  "location": "text"
+ },
+ {
+  "row": 4,
+  "column": "motivation",
+  "kind": "address",
+  "start": 59,
+  "end": 77,
+  "value": "пр. Аль-Фараби 133",
+  "location": "text"
+ },
+ {
+  "row": 4,
+  "column": "motivation",
+  "kind": "email",
+  "start": 126,
+  "end": 147,
+  "value": "erlan.kasy20@inbox.ru",
+  "location": "text"
+ },
+ {
+  "row": 5,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Касымов Алихан",
+  "location": "column"
+ },
+ {
+  "row": 5,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "26/12/2004",
+  "location": "column"
+ },
+ {
+  "row": 5,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "041226575519",
+  "location": "column"
+ },
+ {
+  "row": 5,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 777 750 04 74",
+  "location": "column"
+ },
+ {
+  "row": 5,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 19,
+  "value": "alihan_kasy@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 5,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 38,
+  "value": "г. Алматы, мкр. Аксай-4, д. 52, кв. 62",
+  "location": "column"
+ },
+ {
+  "row": 5,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 5,
+  "value": "астма",
+  "location": "column"
+ },
+ {
+  "row": 5,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Динара Касымова",
+  "location": "text"
+ },
+ {
+  "row": 5,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 24,
+  "end": 35,
+  "value": "87075379907",
+  "location": "text"
+ },
+ {
+  "row": 6,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Сейткалиева Мария",
+  "location": "column"
+ },
+ {
+  "row": 6,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "25.07.1999",
+  "location": "column"
+ },
+ {
+  "row": 6,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "990725400181",
+  "location": "column"
+ },
+ {
+  "row": 6,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 17,
+  "value": "8 (705) 972-99-75",
+  "location": "column"
+ },
+ {
+  "row": 6,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 18,
+  "value": "mariyaseit@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 6,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 35,
+  "value": "г. Конаев, ул. Абая, д. 91, кв. 115",
+  "location": "column"
+ },
+ {
+  "row": 6,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 22,
+  "value": "сахарный диабет 1 типа",
+  "location": "column"
+ },
+ {
+  "row": 6,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 19,
+  "value": "Бауыржан Сейткалиев",
+  "location": "text"
+ },
+ {
+  "row": 6,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 28,
+  "end": 43,
+  "value": "8-707-304-34-83",
+  "location": "text"
+ },
+ {
+  "row": 7,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Искакова Аружан",
+  "location": "column"
+ },
+ {
+  "row": 7,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "14.06.2007",
+  "location": "column"
+ },
+ {
+  "row": 7,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "070614688876",
+  "location": "column"
+ },
+ {
+  "row": 7,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 12,
+  "value": "+77780222791",
+  "location": "column"
+ },
+ {
+  "row": 7,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 21,
+  "value": "aruzhaniska@gmail.com",
+  "location": "column"
+ },
+ {
+  "row": 7,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 41,
+  "value": "г. Алматы, ул. Байзакова, д. 137, кв. 104",
+  "location": "column"
+ },
+ {
+  "row": 7,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 22,
+  "value": "сахарный диабет 1 типа",
+  "location": "column"
+ },
+ {
+  "row": 7,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Нурлан Искаков",
+  "location": "text"
+ },
+ {
+  "row": 7,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 23,
+  "end": 39,
+  "value": "+7 707 340 18 78",
+  "location": "text"
+ },
+ {
+  "row": 7,
+  "column": "motivation",
+  "kind": "name",
+  "start": 76,
+  "end": 89,
+  "value": "Алихан Петров",
+  "location": "text"
+ },
+ {
+  "row": 8,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Искаков Темирлан",
+  "location": "column"
+ },
+ {
+  "row": 8,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2000-07-17",
+  "location": "column"
+ },
+ {
+  "row": 8,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "000717512524",
+  "location": "column"
+ },
+ {
+  "row": 8,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 11,
+  "value": "87026751361",
+  "location": "column"
+ },
+ {
+  "row": 8,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 22,
+  "value": "temirlan.iska0@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 8,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 41,
+  "value": "г. Алматы, ул. Розыбакиева, д. 24, кв. 93",
+  "location": "column"
+ },
+ {
+  "row": 8,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 17,
+  "value": "аллергия на орехи",
+  "location": "column"
+ },
+ {
+  "row": 8,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Бауыржан Искаков",
+  "location": "text"
+ },
+ {
+  "row": 8,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 25,
+  "end": 40,
+  "value": "8-707-167-23-26",
+  "location": "text"
+ },
+ {
+  "row": 8,
+  "column": "motivation",
+  "kind": "email",
+  "start": 65,
+  "end": 94,
+  "value": "temirlan.iska0 собака mail.ru",
+  "location": "text"
+ },
+ {
+  "row": 9,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Бекенова Аяулым",
+  "location": "column"
+ },
+ {
+  "row": 9,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "08/06/2003",
+  "location": "column"
+ },
+ {
+  "row": 9,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "030608642640",
+  "location": "column"
+ },
+ {
+  "row": 9,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 777 113 11 44",
+  "location": "column"
+ },
+ {
+  "row": 9,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 23,
+  "value": "ayaulym_beke3@gmail.com",
+  "location": "column"
+ },
+ {
+  "row": 9,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 40,
+  "value": "г. Астана, пр. Аль-Фараби, д. 22, кв. 78",
+  "location": "column"
+ },
+ {
+  "row": 9,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Гаухар Бекенова",
+  "location": "text"
+ },
+ {
+  "row": 9,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 24,
+  "end": 40,
+  "value": "+7 778 751 40 26",
+  "location": "text"
+ },
+ {
+  "row": 10,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 13,
+  "value": "Искакова Дана",
+  "location": "column"
+ },
+ {
+  "row": 10,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "15.05.2005",
+  "location": "column"
+ },
+ {
+  "row": 10,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "050515648345",
+  "location": "column"
+ },
+ {
+  "row": 10,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 701 831 24 02",
+  "location": "column"
+ },
+ {
+  "row": 10,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 17,
+  "value": "dana.iska@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 10,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 39,
+  "value": "г. Астана, мкр. Аксай-4, д. 169, кв. 64",
+  "location": "column"
+ },
+ {
+  "row": 10,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Гульнара Искакова",
+  "location": "text"
+ },
+ {
+  "row": 10,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 26,
+  "end": 41,
+  "value": "8-747-504-00-08",
+  "location": "text"
+ },
+ {
+  "row": 10,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 46,
+  "end": 61,
+  "value": "8.701.831.24.02",
+  "location": "text"
+ },
+ {
+  "row": 10,
+  "column": "motivation",
+  "kind": "birth_date",
+  "start": 80,
+  "end": 90,
+  "value": "15.05.2005",
+  "location": "text"
+ },
+ {
+  "row": 11,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Касымов Ерасыл",
+  "location": "column"
+ },
+ {
+  "row": 11,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2010-04-06",
+  "location": "column"
+ },
+ {
+  "row": 11,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "100406584933",
+  "location": "column"
+ },
+ {
+  "row": 11,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 11,
+  "value": "87012014620",
+  "location": "column"
+ },
+ {
+  "row": 11,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 22,
+  "value": "erasylkasy10@gmail.com",
+  "location": "column"
+ },
+ {
+  "row": 11,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 37,
+  "value": "г. Конаев, ул. Сатпаева, д. 1, кв. 43",
+  "location": "column"
+ },
+ {
+  "row": 11,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 22,
+  "value": "сахарный диабет 1 типа",
+  "location": "column"
+ },
+ {
+  "row": 11,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Динара Касымова",
+  "location": "text"
+ },
+ {
+  "row": 11,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 24,
+  "end": 39,
+  "value": "8-705-247-04-55",
+  "location": "text"
+ },
+ {
+  "row": 11,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 74,
+  "end": 85,
+  "value": "87012014620",
+  "location": "text"
+ },
+ {
+  "row": 12,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Искаков Алихан",
+  "location": "column"
+ },
+ {
+  "row": 12,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "10/02/1996",
+  "location": "column"
+ },
+ {
+  "row": 12,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "960210398299",
+  "location": "column"
+ },
+ {
+  "row": 12,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 15,
+  "value": "8-705-690-60-44",
+  "location": "column"
+ },
+ {
+  "row": 12,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 18,
+  "value": "alihaniska@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 12,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 40,
+  "value": "г. Астана, ул. Жандосова, д. 126, кв. 34",
+  "location": "column"
+ },
+ {
+  "row": 12,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 22,
+  "value": "сахарный диабет 1 типа",
+  "location": "column"
+ },
+ {
+  "row": 12,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Бауыржан Искаков",
+  "location": "text"
+ },
+ {
+  "row": 12,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 25,
+  "end": 42,
+  "value": "8 (705) 492-08-68",
+  "location": "text"
+ },
+ {
+  "row": 12,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 101,
+  "end": 117,
+  "value": "+7 705 690 60 44",
+  "location": "text"
+ },
+ {
+  "row": 13,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 9,
+  "value": "Ким Ерлан",
+  "location": "column"
+ },
+ {
+  "row": 13,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "18/10/2007",
+  "location": "column"
+ },
+ {
+  "row": 13,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "071018517407",
+  "location": "column"
+ },
+ {
+  "row": 13,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 776 414 33 37",
+  "location": "column"
+ },
+ {
+  "row": 13,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 19,
+  "value": "erlankim96@inbox.ru",
+  "location": "column"
+ },
+ {
+  "row": 13,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 41,
+  "value": "г. Шымкент, ул. Жандосова, д. 173, кв. 63",
+  "location": "column"
+ },
+ {
+  "row": 13,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 17,
+  "value": "аллергия на орехи",
+  "location": "column"
+ },
+ {
+  "row": 13,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 9,
+  "value": "Марат Ким",
+  "location": "text"
+ },
+ {
+  "row": 13,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 18,
+  "end": 35,
+  "value": "8 (702) 925-44-99",
+  "location": "text"
+ },
+ {
+  "row": 13,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 68,
+  "end": 79,
+  "value": "87764143337",
+  "location": "text"
+ },
+ {
+  "row": 13,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 91,
+  "end": 106,
+  "value": "8.776.414.33.37",
+  "location": "text"
+ },
+ {
+  "row": 14,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Искакова Айгерим",
+  "location": "column"
+ },
+ {
+  "row": 14,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2000-06-20",
+  "location": "column"
+ },
+ {
+  "row": 14,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "000620619129",
+  "location": "column"
+ },
+ {
+  "row": 14,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 701 471 87 46",
+  "location": "column"
+ },
+ {
+  "row": 14,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 21,
+  "value": "aigerim.iska0@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 14,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 38,
+  "value": "г. Конаев, мкр Самал-2, д. 175, кв. 58",
+  "location": "column"
+ },
+ {
+  "row": 14,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Жанар Искакова",
+  "location": "text"
+ },
+ {
+  "row": 14,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 23,
+  "end": 35,
+  "value": "+77059841537",
+  "location": "text"
+ },
+ {
+  "row": 15,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Омарова Айгерим",
+  "location": "column"
+ },
+ {
+  "row": 15,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "1996-01-15",
+  "location": "column"
+ },
+ {
+  "row": 15,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "960115491565",
+  "location": "column"
+ },
+ {
+  "row": 15,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 12,
+  "value": "+77751304451",
+  "location": "column"
+ },
+ {
+  "row": 15,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 23,
+  "value": "aigerim.omar96@inbox.ru",
+  "location": "column"
+ },
+ {
+  "row": 15,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 40,
+  "value": "г. Алматы, ул. Байзакова, д. 141, кв. 27",
+  "location": "column"
+ },
+ {
+  "row": 15,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 21,
+  "value": "не может долго стоять",
+  "location": "column"
+ },
+ {
+  "row": 15,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 12,
+  "value": "Асхат Омаров",
+  "location": "text"
+ },
+ {
+  "row": 15,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 21,
+  "end": 32,
+  "value": "87020423468",
+  "location": "text"
+ },
+ {
+  "row": 15,
+  "column": "motivation",
+  "kind": "email",
+  "start": 43,
+  "end": 73,
+  "value": "aigerim.omar96 собака inbox.ru",
+  "location": "text"
+ },
+ {
+  "row": 16,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Нурланов Дмитрий",
+  "location": "column"
+ },
+ {
+  "row": 16,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2006-11-21",
+  "location": "column"
+ },
+ {
+  "row": 16,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "061121547863",
+  "location": "column"
+ },
+ {
+  "row": 16,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "8 (705) 765-44-4",
+  "location": "column"
+ },
+ {
+  "row": 16,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 20,
+  "value": "dmitriinurl@inbox.ru",
+  "location": "column"
+ },
+ {
+  "row": 16,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 37,
+  "value": "г. Алматы, ул. Толе би, д. 45, кв. 44",
+  "location": "column"
+ },
+ {
+  "row": 16,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 18,
+  "value": "Гульнара Нурланова",
+  "location": "text"
+ },
+ {
+  "row": 16,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 27,
+  "end": 39,
+  "value": "+77023878375",
+  "location": "text"
+ },
+ {
+  "row": 17,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Касымова Мадина",
+  "location": "column"
+ },
+ {
+  "row": 17,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "13/06/1996",
+  "location": "column"
+ },
+ {
+  "row": 17,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "960613428830",
+  "location": "column"
+ },
+ {
+  "row": 17,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 775 836 45 07",
+  "location": "column"
+ },
+ {
+  "row": 17,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 21,
+  "value": "madina_kasy96@mail.kz",
+  "location": "column"
+ },
+ {
+  "row": 17,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 37,
+  "value": "г. Алматы, мкр Самал-2, д. 22, кв. 71",
+  "location": "column"
+ },
+ {
+  "row": 17,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 21,
+  "value": "не может долго стоять",
+  "location": "column"
+ },
+ {
+  "row": 17,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Гульнара Касымова",
+  "location": "text"
+ },
+ {
+  "row": 17,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 26,
+  "end": 38,
+  "value": "+77756764020",
+  "location": "text"
+ },
+ {
+  "row": 17,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 89,
+  "end": 104,
+  "value": "8.775.836.45.07",
+  "location": "text"
+ },
+ {
+  "row": 18,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Петров Дмитрий",
+  "location": "column"
+ },
+ {
+  "row": 18,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2002-10-24",
+  "location": "column"
+ },
+ {
+  "row": 18,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "021024543905",
+  "location": "column"
+ },
+ {
+  "row": 18,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 11,
+  "value": "87776111489",
+  "location": "column"
+ },
+ {
+  "row": 18,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 20,
+  "value": "dmitriipetr2@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 18,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 40,
+  "value": "г. Алматы, ул. Жандосова, д. 171, кв. 55",
+  "location": "column"
+ },
+ {
+  "row": 18,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Динара Петрова",
+  "location": "text"
+ },
+ {
+  "row": 18,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 23,
+  "end": 39,
+  "value": "+7 747 537 83 83",
+  "location": "text"
+ },
+ {
+  "row": 18,
+  "column": "motivation",
+  "kind": "address",
+  "start": 66,
+  "end": 83,
+  "value": "ул. Жандосова 128",
+  "location": "text"
+ },
+ {
+  "row": 18,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 125,
+  "end": 137,
+  "value": "+77776111489",
+  "location": "text"
+ },
+ {
+  "row": 19,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 10,
+  "value": "Ким Ерасыл",
+  "location": "column"
+ },
+ {
+  "row": 19,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2004-11-20",
+  "location": "column"
+ },
+ {
+  "row": 19,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "041120544196",
+  "location": "column"
+ },
+ {
+  "row": 19,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 777 137 34 33",
+  "location": "column"
+ },
+ {
+  "row": 19,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 19,
+  "value": "erasylkim4@inbox.ru",
+  "location": "column"
+ },
+ {
+  "row": 19,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 39,
+  "value": "г. Астана, ул. Сатпаева, д. 101, кв. 58",
+  "location": "column"
+ },
+ {
+  "row": 19,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 9,
+  "value": "Марат Ким",
+  "location": "text"
+ },
+ {
+  "row": 19,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 18,
+  "end": 34,
+  "value": "+7 776 609 26 03",
+  "location": "text"
+ },
+ {
+  "row": 19,
+  "column": "motivation",
+  "kind": "email",
+  "start": 55,
+  "end": 81,
+  "value": "erasylkim4 собака inbox.ru",
+  "location": "text"
+ },
+ {
+  "row": 20,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Искакова Томирис",
+  "location": "column"
+ },
+ {
+  "row": 20,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2006-06-27",
+  "location": "column"
+ },
+ {
+  "row": 20,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "060627656183",
+  "location": "column"
+ },
+ {
+  "row": 20,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 12,
+  "value": "+77755572101",
+  "location": "column"
+ },
+ {
+  "row": 20,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 21,
+  "value": "tomirisiska40@mail.kz",
+  "location": "column"
+ },
+ {
+  "row": 20,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 40,
+  "value": "г. Алматы, ул. Жандосова, д. 161, кв. 99",
+  "location": "column"
+ },
+ {
+  "row": 20,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 17,
+  "value": "аллергия на орехи",
+  "location": "column"
+ },
+ {
+  "row": 20,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Жанар Искакова",
+  "location": "text"
+ },
+ {
+  "row": 20,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 23,
+  "end": 40,
+  "value": "8 (775) 107-35-87",
+  "location": "text"
+ },
+ {
+  "row": 20,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 67,
+  "end": 82,
+  "value": "8.775.557.21.01",
+  "location": "text"
+ },
+ {
+  "row": 21,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Нурланова Аяулым",
+  "location": "column"
+ },
+ {
+  "row": 21,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "15/05/2000",
+  "location": "column"
+ },
+ {
+  "row": 21,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "000515609101",
+  "location": "column"
+ },
+ {
+  "row": 21,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 17,
+  "value": "8 (771) 545-90-45",
+  "location": "column"
+ },
+ {
+  "row": 21,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 21,
+  "value": "ayaulym_nurl9@mail.kz",
+  "location": "column"
+ },
+ {
+  "row": 21,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 41,
+  "value": "г. Алматы, ул. Розыбакиева, д. 82, кв. 59",
+  "location": "column"
+ },
+ {
+  "row": 21,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Елена Нурланова",
+  "location": "text"
+ },
+ {
+  "row": 21,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 24,
+  "end": 40,
+  "value": "+7 776 646 72 72",
+  "location": "text"
+ },
+ {
+  "row": 21,
+  "column": "motivation",
+  "kind": "social",
+  "start": 57,
+  "end": 69,
+  "value": "@ayaulym.art",
+  "location": "text"
+ },
+ {
+  "row": 22,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Касымова Аружан",
+  "location": "column"
+ },
+ {
+  "row": 22,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2015-03-10",
+  "location": "column"
+ },
+ {
+  "row": 22,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "050222631671",
+  "location": "column"
+ },
+ {
+  "row": 22,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 17,
+  "value": "8 (776) 885-26-11",
+  "location": "column"
+ },
+ {
+  "row": 22,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 19,
+  "value": "aruzhankasy@mail.kz",
+  "location": "column"
+ },
+ {
+  "row": 22,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 41,
+  "value": "г. Конаев, ул. Розыбакиева, д. 17, кв. 51",
+  "location": "column"
+ },
+ {
+  "row": 22,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 13,
+  "value": "Марат Касымов",
+  "location": "text"
+ },
+ {
+  "row": 22,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 22,
+  "end": 33,
+  "value": "87072679381",
+  "location": "text"
+ },
+ {
+  "row": 23,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 9,
+  "value": "Ким Ерлан",
+  "location": "column"
+ },
+ {
+  "row": 23,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2006-05-28",
+  "location": "column"
+ },
+ {
+  "row": 23,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "060528599310",
+  "location": "column"
+ },
+ {
+  "row": 23,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 15,
+  "value": "8-776-375-04-31",
+  "location": "column"
+ },
+ {
+  "row": 23,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 18,
+  "value": "erlankim@gmail.com",
+  "location": "column"
+ },
+ {
+  "row": 23,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 39,
+  "value": "г. Алматы, ул. Жандосова, д. 3, кв. 105",
+  "location": "column"
+ },
+ {
+  "row": 23,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 21,
+  "value": "не может долго стоять",
+  "location": "column"
+ },
+ {
+  "row": 23,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 12,
+  "value": "Гульнара Ким",
+  "location": "text"
+ },
+ {
+  "row": 23,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 21,
+  "end": 38,
+  "value": "8 (776) 940-19-95",
+  "location": "text"
+ },
+ {
+  "row": 23,
+  "column": "motivation",
+  "kind": "name",
+  "start": 79,
+  "end": 94,
+  "value": "Асель Нурланова",
+  "location": "text"
+ },
+ {
+  "row": 24,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Ахметова Асель",
+  "location": "column"
+ },
+ {
+  "row": 24,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2007-02-12",
+  "location": "column"
+ },
+ {
+  "row": 24,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "070212664467",
+  "location": "column"
+ },
+ {
+  "row": 24,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 775 168 28 12",
+  "location": "column"
+ },
+ {
+  "row": 24,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 18,
+  "value": "asel_ahme@inbox.ru",
+  "location": "column"
+ },
+ {
+  "row": 24,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 40,
+  "value": "г. Алматы, мкр. Аксай-4, д. 148, кв. 114",
+  "location": "column"
+ },
+ {
+  "row": 24,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Гаухар Ахметова",
+  "location": "text"
+ },
+ {
+  "row": 24,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 24,
+  "end": 41,
+  "value": "8 (771) 660-53-66",
+  "location": "text"
+ },
+ {
+  "row": 24,
+  "column": "motivation",
+  "kind": "social",
+  "start": 65,
+  "end": 74,
+  "value": "@asel.art",
+  "location": "text"
+ },
+ {
+  "row": 24,
+  "column": "motivation",
+  "kind": "email",
+  "start": 83,
+  "end": 108,
+  "value": "asel_ahme собака inbox.ru",
+  "location": "text"
+ },
+ {
+  "row": 25,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 10,
+  "value": "Ким Аружан",
+  "location": "column"
+ },
+ {
+  "row": 25,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2004-11-23",
+  "location": "column"
+ },
+ {
+  "row": 25,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "041123616738",
+  "location": "column"
+ },
+ {
+  "row": 25,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 17,
+  "value": "8 (771) 822-54-28",
+  "location": "column"
+ },
+ {
+  "row": 25,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 20,
+  "value": "aruzhankim74@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 25,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 36,
+  "value": "г. Алматы, ул. Абая, д. 144, кв. 108",
+  "location": "column"
+ },
+ {
+  "row": 25,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 21,
+  "value": "не может долго стоять",
+  "location": "column"
+ },
+ {
+  "row": 25,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 9,
+  "value": "Сауле Ким",
+  "location": "text"
+ },
+ {
+  "row": 25,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 18,
+  "end": 35,
+  "value": "8 (776) 509-61-92",
+  "location": "text"
+ },
+ {
+  "row": 25,
+  "column": "motivation",
+  "kind": "birth_date",
+  "start": 101,
+  "end": 111,
+  "value": "23.11.2004",
+  "location": "text"
+ },
+ {
+  "row": 26,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Нурланова Томирис",
+  "location": "column"
+ },
+ {
+  "row": 26,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2005-06-03",
+  "location": "column"
+ },
+ {
+  "row": 26,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "050603673795",
+  "location": "column"
+ },
+ {
+  "row": 26,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 17,
+  "value": "8 (775) 657-87-20",
+  "location": "column"
+ },
+ {
+  "row": 26,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 22,
+  "value": "tomiris.nurl@gmail.com",
+  "location": "column"
+ },
+ {
+  "row": 26,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 38,
+  "value": "г. Астана, мкр Самал-2, д. 74, кв. 104",
+  "location": "column"
+ },
+ {
+  "row": 26,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Бауыржан Нурланов",
+  "location": "text"
+ },
+ {
+  "row": 26,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 26,
+  "end": 38,
+  "value": "+77751125651",
+  "location": "text"
+ },
+ {
+  "row": 26,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 65,
+  "end": 82,
+  "value": "8 (775) 657-87-20",
+  "location": "text"
+ },
+ {
+  "row": 27,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Жумабаев Темирлан",
+  "location": "column"
+ },
+ {
+  "row": 27,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "06.04.2003",
+  "location": "column"
+ },
+ {
+  "row": 27,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "030406550329",
+  "location": "column"
+ },
+ {
+  "row": 27,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 17,
+  "value": "8 (705) 487-39-49",
+  "location": "column"
+ },
+ {
+  "row": 27,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 22,
+  "value": "temirlan_zhum3@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 27,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 39,
+  "value": "г. Астана, ул. Сатпаева, д. 158, кв. 96",
+  "location": "column"
+ },
+ {
+  "row": 27,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Жанар Жумабаева",
+  "location": "text"
+ },
+ {
+  "row": 27,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 24,
+  "end": 36,
+  "value": "+77716241805",
+  "location": "text"
+ },
+ {
+  "row": 27,
+  "column": "motivation",
+  "kind": "email",
+  "start": 108,
+  "end": 130,
+  "value": "temirlan_zhum3@mail.ru",
+  "location": "text"
+ },
+ {
+  "row": 28,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 10,
+  "value": "Ким Руслан",
+  "location": "column"
+ },
+ {
+  "row": 28,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "05/01/2003",
+  "location": "column"
+ },
+ {
+  "row": 28,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "030105527398",
+  "location": "column"
+ },
+ {
+  "row": 28,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 15,
+  "value": "8.701.324.96.68",
+  "location": "column"
+ },
+ {
+  "row": 28,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 19,
+  "value": "ruslan_kim1@mail.kz",
+  "location": "column"
+ },
+ {
+  "row": 28,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 37,
+  "value": "г. Конаев, ул. Сатпаева, д. 35, кв. 2",
+  "location": "column"
+ },
+ {
+  "row": 28,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 9,
+  "value": "Сауле Ким",
+  "location": "text"
+ },
+ {
+  "row": 28,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 18,
+  "end": 35,
+  "value": "8 (701) 954-18-58",
+  "location": "text"
+ },
+ {
+  "row": 28,
+  "column": "motivation",
+  "kind": "address",
+  "start": 66,
+  "end": 82,
+  "value": "ул. Жандосова 94",
+  "location": "text"
+ },
+ {
+  "row": 28,
+  "column": "motivation",
+  "kind": "social",
+  "start": 121,
+  "end": 132,
+  "value": "@ruslan_vol",
+  "location": "text"
+ },
+ {
+  "row": 29,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Нурланов Дмитрий",
+  "location": "column"
+ },
+ {
+  "row": 29,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "05.01.2005",
+  "location": "column"
+ },
+ {
+  "row": 29,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "050105500082",
+  "location": "column"
+ },
+ {
+  "row": 29,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 12,
+  "value": "+77775997987",
+  "location": "column"
+ },
+ {
+  "row": 29,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 20,
+  "value": "dmitrii.nurl@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 29,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 38,
+  "value": "г. Алматы, ул. Толе би, д. 168, кв. 58",
+  "location": "column"
+ },
+ {
+  "row": 29,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 18,
+  "value": "Гульнара Нурланова",
+  "location": "text"
+ },
+ {
+  "row": 29,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 27,
+  "end": 39,
+  "value": "+77050109832",
+  "location": "text"
+ },
+ {
+  "row": 30,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 12,
+  "value": "Омаров Ерлан",
+  "location": "column"
+ },
+ {
+  "row": 30,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2001-11-26",
+  "location": "column"
+ },
+ {
+  "row": 30,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "011126543323",
+  "location": "column"
+ },
+ {
+  "row": 30,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 12,
+  "value": "+77776844318",
+  "location": "column"
+ },
+ {
+  "row": 30,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 21,
+  "value": "erlan_omar1@gmail.com",
+  "location": "column"
+ },
+ {
+  "row": 30,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 41,
+  "value": "г. Конаев, ул. Жандосова, д. 147, кв. 114",
+  "location": "column"
+ },
+ {
+  "row": 30,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 21,
+  "value": "не может долго стоять",
+  "location": "column"
+ },
+ {
+  "row": 30,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 12,
+  "value": "Марат Омаров",
+  "location": "text"
+ },
+ {
+  "row": 30,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 21,
+  "end": 36,
+  "value": "8-775-593-68-77",
+  "location": "text"
+ },
+ {
+  "row": 31,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Жумабаева Аружан",
+  "location": "column"
+ },
+ {
+  "row": 31,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "26/09/1996",
+  "location": "column"
+ },
+ {
+  "row": 31,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "960926401952",
+  "location": "column"
+ },
+ {
+  "row": 31,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 11,
+  "value": "87782520002",
+  "location": "column"
+ },
+ {
+  "row": 31,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 21,
+  "value": "aruzhanzhum@gmail.com",
+  "location": "column"
+ },
+ {
+  "row": 31,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 37,
+  "value": "г. Алматы, мкр Самал-2, д. 26, кв. 17",
+  "location": "column"
+ },
+ {
+  "row": 31,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Серик Жумабаев",
+  "location": "text"
+ },
+ {
+  "row": 31,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 23,
+  "end": 39,
+  "value": "+7 702 613 33 10",
+  "location": "text"
+ },
+ {
+  "row": 32,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Омарова Аяулым",
+  "location": "column"
+ },
+ {
+  "row": 32,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "03.10.2001",
+  "location": "column"
+ },
+ {
+  "row": 32,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "011003668158",
+  "location": "column"
+ },
+ {
+  "row": 32,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 12,
+  "value": "+77715987490",
+  "location": "column"
+ },
+ {
+  "row": 32,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 22,
+  "value": "ayaulym.omar7@inbox.ru",
+  "location": "column"
+ },
+ {
+  "row": 32,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 38,
+  "value": "г. Астана, ул. Толе би, д. 126, кв. 89",
+  "location": "column"
+ },
+ {
+  "row": 32,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 22,
+  "value": "сахарный диабет 1 типа",
+  "location": "column"
+ },
+ {
+  "row": 32,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 12,
+  "value": "Серик Омаров",
+  "location": "text"
+ },
+ {
+  "row": 32,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 21,
+  "end": 36,
+  "value": "8-778-319-42-60",
+  "location": "text"
+ },
+ {
+  "row": 32,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 53,
+  "end": 69,
+  "value": "+7 771 598 74 90",
+  "location": "text"
+ },
+ {
+  "row": 33,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Нурланова Аружан",
+  "location": "column"
+ },
+ {
+  "row": 33,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "24/10/2000",
+  "location": "column"
+ },
+ {
+  "row": 33,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "001024661609",
+  "location": "column"
+ },
+ {
+  "row": 33,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 17,
+  "value": "8 (705) 117-81-55",
+  "location": "column"
+ },
+ {
+  "row": 33,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 23,
+  "value": "aruzhan_nurl0@gmail.com",
+  "location": "column"
+ },
+ {
+  "row": 33,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 39,
+  "value": "г. Алматы, ул. Байзакова, д. 50, кв. 35",
+  "location": "column"
+ },
+ {
+  "row": 33,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Жанар Нурланова",
+  "location": "text"
+ },
+ {
+  "row": 33,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 24,
+  "end": 39,
+  "value": "8-775-882-63-72",
+  "location": "text"
+ },
+ {
+  "row": 33,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 101,
+  "end": 118,
+  "value": "8 (705) 117-81-55",
+  "location": "text"
+ },
+ {
+  "row": 33,
+  "column": "motivation",
+  "kind": "name",
+  "start": 148,
+  "end": 158,
+  "value": "Жанель Ким",
+  "location": "text"
+ },
+ {
+  "row": 34,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Садыков Ерасыл",
+  "location": "column"
+ },
+ {
+  "row": 34,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "17/09/2007",
+  "location": "column"
+ },
+ {
+  "row": 34,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "070917544647",
+  "location": "column"
+ },
+ {
+  "row": 34,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 12,
+  "value": "+77713412136",
+  "location": "column"
+ },
+ {
+  "row": 34,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 19,
+  "value": "erasyl.sady@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 34,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 35,
+  "value": "г. Алматы, ул. Абая, д. 63, кв. 117",
+  "location": "column"
+ },
+ {
+  "row": 34,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 11,
+  "value": "носит линзы",
+  "location": "column"
+ },
+ {
+  "row": 34,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Сауле Садыкова",
+  "location": "text"
+ },
+ {
+  "row": 34,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 23,
+  "end": 40,
+  "value": "8 (747) 367-00-66",
+  "location": "text"
+ },
+ {
+  "row": 34,
+  "column": "motivation",
+  "kind": "address",
+  "start": 56,
+  "end": 71,
+  "value": "ул. Сатпаева 66",
+  "location": "text"
+ },
+ {
+  "row": 34,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 106,
+  "end": 121,
+  "value": "8.771.341.21.36",
+  "location": "text"
+ },
+ {
+  "row": 34,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 140,
+  "end": 155,
+  "value": "8-771-341-21-36",
+  "location": "text"
+ },
+ {
+  "row": 35,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 9,
+  "value": "Ким Асель",
+  "location": "column"
+ },
+ {
+  "row": 35,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "23/05/2010",
+  "location": "column"
+ },
+ {
+  "row": 35,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "100523624675",
+  "location": "column"
+ },
+ {
+  "row": 35,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 17,
+  "value": "8 (705) 176-54-16",
+  "location": "column"
+ },
+ {
+  "row": 35,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 16,
+  "value": "asel_kim@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 35,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 39,
+  "value": "г. Астана, ул. Байзакова, д. 90, кв. 13",
+  "location": "column"
+ },
+ {
+  "row": 35,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 17,
+  "value": "аллергия на орехи",
+  "location": "column"
+ },
+ {
+  "row": 35,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 10,
+  "value": "Динара Ким",
+  "location": "text"
+ },
+ {
+  "row": 35,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 19,
+  "end": 30,
+  "value": "87772506710",
+  "location": "text"
+ },
+ {
+  "row": 35,
+  "column": "motivation",
+  "kind": "social",
+  "start": 62,
+  "end": 71,
+  "value": "@asel2010",
+  "location": "text"
+ },
+ {
+  "row": 36,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Омарова Томирис",
+  "location": "column"
+ },
+ {
+  "row": 36,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "2007-09-13",
+  "location": "column"
+ },
+ {
+  "row": 36,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "070913646608",
+  "location": "column"
+ },
+ {
+  "row": 36,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 16,
+  "value": "+7 776 326 81 95",
+  "location": "column"
+ },
+ {
+  "row": 36,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 24,
+  "value": "tomiris.omar53@gmail.com",
+  "location": "column"
+ },
+ {
+  "row": 36,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 40,
+  "value": "г. Алматы, ул. Жандосова, д. 121, кв. 83",
+  "location": "column"
+ },
+ {
+  "row": 36,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 11,
+  "value": "носит линзы",
+  "location": "column"
+ },
+ {
+  "row": 36,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Динара Омарова",
+  "location": "text"
+ },
+ {
+  "row": 36,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 23,
+  "end": 40,
+  "value": "8 (771) 941-34-68",
+  "location": "text"
+ },
+ {
+  "row": 36,
+  "column": "motivation",
+  "kind": "birth_date",
+  "start": 75,
+  "end": 85,
+  "value": "13.09.2007",
+  "location": "text"
+ },
+ {
+  "row": 36,
+  "column": "motivation",
+  "kind": "social",
+  "start": 101,
+  "end": 113,
+  "value": "@tomiris.art",
+  "location": "text"
+ },
+ {
+  "row": 37,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 16,
+  "value": "Тулегенов Санжар",
+  "location": "column"
+ },
+ {
+  "row": 37,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "08.08.2002",
+  "location": "column"
+ },
+ {
+  "row": 37,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "020808545346",
+  "location": "column"
+ },
+ {
+  "row": 37,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 15,
+  "value": "8-776-534-64-62",
+  "location": "column"
+ },
+ {
+  "row": 37,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 21,
+  "value": "sanzhar_tule@inbox.ru",
+  "location": "column"
+ },
+ {
+  "row": 37,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 34,
+  "value": "г. Алматы, ул. Абая, д. 169, кв. 2",
+  "location": "column"
+ },
+ {
+  "row": 37,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 21,
+  "value": "не может долго стоять",
+  "location": "column"
+ },
+ {
+  "row": 37,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Динара Тулегенова",
+  "location": "text"
+ },
+ {
+  "row": 37,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 26,
+  "end": 41,
+  "value": "8-778-152-46-01",
+  "location": "text"
+ },
+ {
+  "row": 38,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 15,
+  "value": "Касымова Аружан",
+  "location": "column"
+ },
+ {
+  "row": 38,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "29/02/2000",
+  "location": "column"
+ },
+ {
+  "row": 38,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "000229673812",
+  "location": "column"
+ },
+ {
+  "row": 38,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 12,
+  "value": "+77076829918",
+  "location": "column"
+ },
+ {
+  "row": 38,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 20,
+  "value": "aruzhan.kasy@mail.kz",
+  "location": "column"
+ },
+ {
+  "row": 38,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 40,
+  "value": "г. Конаев, ул. Жандосова, д. 128, кв. 22",
+  "location": "column"
+ },
+ {
+  "row": 38,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 14,
+  "value": "Нурлан Касымов",
+  "location": "text"
+ },
+ {
+  "row": 38,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 23,
+  "end": 38,
+  "value": "8-777-146-32-77",
+  "location": "text"
+ },
+ {
+  "row": 38,
+  "column": "motivation",
+  "kind": "phone",
+  "start": 61,
+  "end": 76,
+  "value": "8.707.682.99.18",
+  "location": "text"
+ },
+ {
+  "row": 38,
+  "column": "motivation",
+  "kind": "social",
+  "start": 92,
+  "end": 103,
+  "value": "@aruzhan_kz",
+  "location": "text"
+ },
+ {
+  "row": 39,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Тулегенова Мадина",
+  "location": "column"
+ },
+ {
+  "row": 39,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "28.08.2002",
+  "location": "column"
+ },
+ {
+  "row": 39,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "020828687723",
+  "location": "column"
+ },
+ {
+  "row": 39,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 11,
+  "value": "87751250090",
+  "location": "column"
+ },
+ {
+  "row": 39,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 20,
+  "value": "madina.tule2@mail.kz",
+  "location": "column"
+ },
+ {
+  "row": 39,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 38,
+  "value": "г. Алматы, мкр Самал-2, д. 104, кв. 43",
+  "location": "column"
+ },
+ {
+  "row": 39,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Динара Тулегенова",
+  "location": "text"
+ },
+ {
+  "row": 39,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 26,
+  "end": 43,
+  "value": "8 (705) 515-57-88",
+  "location": "text"
+ },
+ {
+  "row": 39,
+  "column": "motivation",
+  "kind": "name",
+  "start": 85,
+  "end": 101,
+  "value": "Аяулым Нурланова",
+  "location": "text"
+ },
+ {
+  "row": 39,
+  "column": "motivation",
+  "kind": "email",
+  "start": 110,
+  "end": 137,
+  "value": "madina.tule2 собака mail.kz",
+  "location": "text"
+ },
+ {
+  "row": 40,
+  "column": "full_name",
+  "kind": "name",
+  "start": 0,
+  "end": 17,
+  "value": "Сейткалиева Мария",
+  "location": "column"
+ },
+ {
+  "row": 40,
+  "column": "birth_date",
+  "kind": "birth_date",
+  "start": 0,
+  "end": 10,
+  "value": "25.07.1999",
+  "location": "column"
+ },
+ {
+  "row": 40,
+  "column": "iin",
+  "kind": "iin",
+  "start": 0,
+  "end": 12,
+  "value": "990725400181",
+  "location": "column"
+ },
+ {
+  "row": 40,
+  "column": "phone",
+  "kind": "phone",
+  "start": 0,
+  "end": 17,
+  "value": "8 (705) 972-99-75",
+  "location": "column"
+ },
+ {
+  "row": 40,
+  "column": "email",
+  "kind": "email",
+  "start": 0,
+  "end": 18,
+  "value": "mariyaseit@mail.ru",
+  "location": "column"
+ },
+ {
+  "row": 40,
+  "column": "address",
+  "kind": "address",
+  "start": 0,
+  "end": 35,
+  "value": "г. Конаев, ул. Абая, д. 91, кв. 115",
+  "location": "column"
+ },
+ {
+  "row": 40,
+  "column": "health_notes",
+  "kind": "health",
+  "start": 0,
+  "end": 22,
+  "value": "сахарный диабет 1 типа",
+  "location": "column"
+ },
+ {
+  "row": 40,
+  "column": "emergency_contact",
+  "kind": "name",
+  "start": 0,
+  "end": 19,
+  "value": "Бауыржан Сейткалиев",
+  "location": "text"
+ },
+ {
+  "row": 40,
+  "column": "emergency_contact",
+  "kind": "phone",
+  "start": 28,
+  "end": 43,
+  "value": "8-707-304-34-83",
+  "location": "text"
+ }
+]
